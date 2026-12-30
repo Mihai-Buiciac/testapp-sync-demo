@@ -1,5 +1,5 @@
 ﻿<?php
-$version = 'v1';
+$version = 'v2';
 $deployedAt = date('Y-m-d H:i:s T');
 ?>
 <!doctype html>
