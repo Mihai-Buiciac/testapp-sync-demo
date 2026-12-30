@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/meimall/testapp.meimall.ro/
+    - /bin/cp index.php $DEPLOYPATH
